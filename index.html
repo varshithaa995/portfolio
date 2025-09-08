@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Varshitha A | Portfolio</title>
+
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;700&display=swap" rel="stylesheet">
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css" rel="stylesheet"/>
+
+  <style>
+    :root {
+      --primary-color: #1c58d8;
+      --primary-dark: #1F252E;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Outfit', sans-serif;
+      line-height: 1.6;
+      background-color: #fff;
+      color: #000;
+    }
+
+    header {
+      background: #fff;
+      padding: 20px 40px;
+      box-shadow: 0 4px 16px rgba(0, 0, 0, 0.1);
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      position: sticky;
+      top: 0;
+      z-index: 999;
+    }
+
+    header .logo a {
+      font-size: 24px;
+      font-weight: 700;
+      color: var(--primary-dark);
+      text-decoration: none;
+    }
+
+    header ul {
+      display: flex;
+      list-style: none;
+      gap: 20px;
+    }
+
+    header ul li a {
+      text-decoration: none;
+      color: #000;
+      font-weight: 600;
+      transition: color 0.3s;
+    }
+
+    header ul li a:hover,
+    header ul li a.active {
+      color: var(--primary-color);
+    }
+
+    section {
+      padding: 80px 20px;
+      max-width: 1100px;
+      margin: auto;
+    }
+
+    h2 {
+      text-align: center;
+      font-size: 32px;
+      color: var(--primary-dark);
+      margin-bottom: 40px;
+    }
+
+    .intro {
+      display: flex;
+      flex-wrap: wrap;
+      align-items: center;
+      justify-content: center;
+      gap: 40px;
+      text-align: center;
+    }
+
+    .intro img {
+      width: 150px;
+      border-radius: 20px;
+      box-shadow: 0 0 20px rgba(0,0,0,0.1);
+    }
+
+    .intro .text {
+      max-width: 600px;
+    }
+
+    .name {
+      color: var(--primary-color);
+    }
+
+    .social {
+      margin-top: 20px;
+      display: flex;
+      justify-content: center;
+      gap: 16px;
+    }
+
+    .social a {
+      color: var(--primary-color);
+      font-size: 20px;
+      text-decoration: none;
+      border: 2px solid var(--primary-color);
+      border-radius: 50%;
+      width: 40px;
+      height: 40px;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      transition: all 0.3s;
+    }
+
+    .social a:hover {
+      background-color: var(--primary-color);
+      color: #fff;
+    }
+
+    .section-grid {
+      display: flex;
+      flex-wrap: wrap;
+      gap: 30px;
+      justify-content: center;
+    }
+
+    .card {
+      background: #f9f9f9;
+      padding: 20px;
+      border-radius: 10px;
+      width: 280px;
+      box-shadow: 0 4px 16px rgba(0,0,0,0.1);
+      transition: 0.3s;
+      text-align: center;
+    }
+
+    .card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 12px 24px rgba(0,0,0,0.2);
+    }
+
+    .card i {
+      font-size: 40px;
+      color: var(--primary-color);
+      margin-bottom: 10px;
+    }
+
+    /* Certification button */
+    .card a {
+      display: inline-block;
+      margin-top: 10px;
+      padding: 8px 14px;
+      background: var(--primary-color);
+      color: #fff;
+      font-size: 14px;
+      font-weight: 600;
+      border-radius: 6px;
+      text-decoration: none;
+      transition: background 0.3s;
+    }
+
+    .card a:hover {
+      background: #163fa5;
+    }
+
+    .contact a {
+      text-decoration: none;
+      color: var(--primary-dark);
+      font-weight: 500;
+      display: flex;
+      align-items: center;
+      gap: 10px;
+      margin: 10px 0;
+    }
+
+    .contact a i {
+      font-size: 20px;
+      color: var(--primary-color);
+    }
+
+    footer {
+      text-align: center;
+      padding: 30px 0;
+      font-size: 14px;
+      color: #888;
+    }
+  </style>
+</head>
+
+<body>
+
+  <header>
+    <div class="logo"><a href="#">Varshitha A</a></div>
+    <ul>
+      <li><a class="active" href="#home">Home</a></li>
+      <li><a href="#about">About</a></li>
+      <li><a href="#internships">Internships</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+  </header>
+
+  <section class="intro" id="home">
+    <img src="image.jpg" alt="Varshitha Photo" />
+    <div class="text">
+      <h1>Hello, I'm <span class="name">Varshitha A</span></h1>
+      <p>Web Developer • Python Programmer • Deep Learning Enthusiast</p>
+      <div class="social">
+        <a href="https://github.com/"><i class="fab fa-github"></i></a>
+        <a href="https://linkedin.com/in/varshitha-a-113435286"><i class="fab fa-linkedin"></i></a>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Career Objective</h2>
+    <div class="section-grid">
+      <div class="card">
+        <i class="fas fa-bullseye"></i>
+        <p>To secure a challenging position in a reputable organization where I can enhance my skills, contribute to the success of the team, and grow both personally and professionally. I aim to leverage my technical knowledge and passion for innovation to contribute to meaningful projects and solve real-world challenges.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="internships">
+    <h2>Internships</h2>
+    <div class="section-grid">
+      <div class="card">
+        <i class="fas fa-robot"></i>
+        <h3>Machine Learning Intern</h3>
+        <p>Navodita Infotech<br>Executed Project: NLP for Text Classification</p>
+      </div>
+      <div class="card">
+        <i class="fas fa-code"></i>
+        <h3>Web Development Intern</h3>
+        <p>SJCIT<br>Worked on web-based applications</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="about">
+    <h2>Technical Skills</h2>
+    <div class="section-grid">
+      <div class="card">
+        <i class="fas fa-code"></i>
+        <p>
+          <strong>Programming:</strong> Python, C (Basic)<br>
+          <strong>Frontend:</strong> HTML, CSS, JavaScript<br>
+          <strong>Backend:</strong> Django<br>
+          <strong>Techniques:</strong> Data Structures & Algorithms<br>
+          <strong>Tools:</strong> VS Code, Anaconda, PyCharm, Jupyter, Sublime Text
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <section id="projects">
+    <h2>Projects</h2>
+    <div class="section-grid">
+      <div class="card">
+        <h3>Electricity Bill Management System</h3>
+        <p>Developed an Electricity Bill Management System to automate the billing and payment process for consumers. Designed to improve efficiency and accuracy while enhancing user experience.</p>
+      </div>
+      <div class="card">
+        <h3>Pneumonia Detection and Classification</h3>
+        <p>Developed a deep learning model using CNN to detect and classify pneumonia from chest X-ray images. Achieved high accuracy in medical image analysis.</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="education">
+    <h2>Education</h2>
+    <div class="section-grid">
+      <div class="card">
+        <h3>SJC Institute of Technology</h3>
+        <p>BE in Computer Science (2021–2025) – 9.01 CGPA</p>
+      </div>
+      <div class="card">
+        <h3>SBGNS Rural Composite PU College</h3>
+        <p>PUC (2019–2021) – 96.16%</p>
+      </div>
+      <div class="card">
+        <h3>BGS High School</h3>
+        <p>SSLC (2018–2019) – 95.68%</p>
+      </div>
+    </div>
+  </section>
+
+  <section id="certifications">
+    <h2>Certifications</h2>
+    <div class="section-grid">
+      <div class="card">
+        <i class="fas fa-certificate"></i>
+        <h3>Python Bootcamp</h3>
+        <p>Udemy</p>
+        <a href="c:\Users\varsh\AppData\Local\Packages\5319275A.WhatsAppDesktop_cv1g1gvanyjgm\TempState\7842736671A89F06DEE2C7049C5B9A89\WhatsApp Image 2025-09-08 at 17.18.14_1454954c.jpg" target="_blank">View Certificate</a>
+      </div>
+      <div class="card">
+        <i class="fas fa-network-wired"></i>
+        <h3>Networking Basics</h3>
+        <p>CISCO</p>
+        <a href="c:\Users\varsh\OneDrive\Desktop\certificates\cisco certificate.pdf" target="_blank">View Certificate</a>
+      </div>
+      <div class="card">
+        <i class="fas fa-book"></i>
+        <h3>Object Oriented Programming</h3>
+        <p>Infosys Springboard</p>
+        <a href="c:\Users\varsh\OneDrive\Desktop\certificates\oop using python certificate.pdf" target="_blank">View Certificate</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="contact">
+    <h2>Contact</h2>
+    <div class="contact">
+      <a href="mailto:varshithaa995@gmail.com"><i class="fas fa-envelope"></i> varshithaa995@gmail.com</a>
+      <a href="#"><i class="fas fa-phone"></i> +91 8197388928</a>
+      <a href="#"><i class="fas fa-map-marker-alt"></i> Karnataka, India</a>
+    </div>
+  </section>
+
+  <footer>
+    © 2025 Varshitha A • Portfolio
+  </footer>
+
+</body>
+</html>
